@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopika S - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="templatemo-nexaverse.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-ring"></div>
+        <div class="loading-text">Initializing Portfolio...</div>
+    </div>
+
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header" id="mainHeader">
+            <div class="logo draggable-logo" id="draggableLogo" role="button" tabindex="0" aria-label="Move portfolio logo" title="Move portfolio logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00f0ff"/>
+                            <stop offset="100%" style="stop-color:#ff00d4"/>
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,5 95,30 95,70 50,95 5,70 5,30" fill="none" stroke="url(#logoGradient)" stroke-width="2"/>
+                    <polygon points="50,20 80,37 80,63 50,80 20,63 20,37" fill="none" stroke="url(#logoGradient)" stroke-width="1.5" opacity="0.6"/>
+                    <circle cx="50" cy="50" r="12" fill="url(#logoGradient)" opacity="0.3"/>
+                    <circle cx="50" cy="50" r="6" fill="url(#logoGradient)"/>
+                </svg>
+            </div>
+            <h1 class="brand-name">Gopika S</h1>
+            <p class="tagline">Full-Stack & Generative AI Developer</p>
+            <div class="social-links" aria-label="Social profiles">
+                <a class="social-link" href="https://github.com/gopika-13-S" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile" title="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.58 2.35 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.17 9.17 0 0 1 12 6.95c.85 0 1.7.12 2.5.36 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.25 10.25 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z"/>
+                    </svg>
+                    <span class="social-label">GitHub</span>
+                </a>
+                <a class="social-link" href="https://www.linkedin.com/in/gopika-s-105247305/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M5.2 3.5A2.2 2.2 0 1 1 .8 3.5a2.2 2.2 0 0 1 4.4 0ZM1 8h4.3v13H1V8Zm6.8 0h4.1v1.78h.06c.57-1.08 1.97-2.22 4.06-2.22 4.34 0 5.14 2.86 5.14 6.58V21h-4.3v-6.08c0-1.45-.03-3.32-2.02-3.32-2.02 0-2.33 1.58-2.33 3.21V21H7.8V8Z" transform="translate(0 .25)"/>
+                    </svg>
+                    <span class="social-label">LinkedIn</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-item initial-load" data-section="introduction">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon" viewBox="0 0 24 24" focusable="false"><path d="M13.6 2.7c.3 3.1 2.2 4.8 4.7 5.5 2.1.5 3.1 2.1 3 4.3-.2 4.7-3.8 8.1-8.5 8.1-4.9 0-8.4-3.1-8.4-7.5 0-3.3 2.1-6.2 5.5-7.5-.2 2.2.7 3.3 2.1 3.6.9-1.7 1.3-3.8 1.6-6.5Z"/><path d="M12 14.1c-1.3 1.2-1.9 2.3-1.9 3.3 0 1.5 1.1 2.5 2.7 2.5 1.7 0 2.8-1.1 2.8-2.7 0-1.4-.9-2.5-2.4-3.7l-1.2.6Z"/></svg>
+                </div>
+                <div class="menu-title">Introduction</div>
+            </div>
+            <div class="menu-item initial-load" data-section="services">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon skill-icon" viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+    <defs>
+        <filter id="skillBulbGlow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="1.8" result="blur"></feGaussianBlur>
+            <feMerge>
+                <feMergeNode in="blur"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+    </defs>
+
+    <!-- Glowing lightbulb layer -->
+    <g
+        filter="url(#skillBulbGlow)"
+        opacity="0.95"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <path d="M8.3 14.7c-.9-.8-1.5-2-1.5-3.4A5.2 5.2 0 0 1 12 6.1a5.2 5.2 0 0 1 5.2 5.2c0 1.4-.6 2.6-1.5 3.4-.7.7-1.2 1.3-1.4 2.2h-4.6c-.2-.9-.7-1.5-1.4-2.2Z"></path>
+        <path d="M9.9 19h4.2M10.5 21h3M12 2.5v1.2M4.9 5.2l.8.8M19.1 5.2l-.8.8"></path>
+    </g>
+
+    <!-- Sharp lightbulb layer -->
+    <g
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.55"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    >
+        <path d="M8.3 14.7c-.9-.8-1.5-2-1.5-3.4A5.2 5.2 0 0 1 12 6.1a5.2 5.2 0 0 1 5.2 5.2c0 1.4-.6 2.6-1.5 3.4-.7.7-1.2 1.3-1.4 2.2h-4.6c-.2-.9-.7-1.5-1.4-2.2Z"></path>
+        <path d="M9.9 19h4.2M10.5 21h3M12 2.5v1.2M4.9 5.2l.8.8M19.1 5.2l-.8.8"></path>
+    </g>
+</svg>
+                </div>
+                <div class="menu-title">Skills</div>
+            </div>
+            <div class="menu-item initial-load" data-section="gallery">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon" viewBox="0 0 24 24" focusable="false"><path d="M4 7.5h5l1.7 2H20v8.8A1.7 1.7 0 0 1 18.3 20H5.7A1.7 1.7 0 0 1 4 18.3V7.5Z"/><path d="M4 7.5V5.7A1.7 1.7 0 0 1 5.7 4h4l1.8 2H18a2 2 0 0 1 2 2"/></svg>
+                </div>
+                <div class="menu-title">Projects</div>
+            </div>
+            <div class="menu-item initial-load" data-section="testimonials">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon" viewBox="0 0 24 24" focusable="false"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M4 12h16M10 12v2h4v-2"/></svg>
+                </div>
+                <div class="menu-title">Experience</div>
+            </div>
+            <div class="menu-item initial-load" data-section="about">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0M4 20h16"/></svg>
+                </div>
+                <div class="menu-title">About</div>
+            </div>
+            <div class="menu-item initial-load" data-section="contact">
+                <div class="menu-badge" aria-hidden="true">
+                    <svg class="menu-icon" viewBox="0 0 24 24" focusable="false"><path d="M6.5 4.5c.6-.6 1.6-.7 2.3-.2l2.2 1.6c.7.5.9 1.4.5 2.2l-1 1.8a13.9 13.9 0 0 0 3.6 3.6l1.8-1c.8-.4 1.7-.2 2.2.5l1.6 2.2c.5.7.4 1.7-.2 2.3l-1.2 1.2c-.7.7-1.8 1-2.8.7-2.6-.8-5.2-2.4-7.4-4.6S4.3 12.4 3.5 9.8c-.3-1 0-2.1.7-2.8l2.3-2.5Z"/></svg>
+                </div>
+                <div class="menu-title">Contact</div>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div id="contentArea">
+            <!-- Introduction Section -->
+            <div class="content-section" id="introduction">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <!-- Hero Banner -->
+                <div class="intro-hero">
+                    <div class="intro-hero-content">
+                        <span class="intro-badge">Open to Opportunities</span>
+                        <h1 class="intro-headline">Hi, I'm Gopika S<br><span>Full-Stack & Data</span> Engineer</h1>
+                        <p class="intro-subtext">CS Engineering student (8.4 CGPA) building full-stack applications, PySpark data pipelines, and AI-driven systems — from fraud-detection models to production-style ETL pipelines.</p>
+                        <div class="intro-cta-group">
+                            <a class="intro-cta-primary" href="#gallery" onclick="openProjects(event)">View My Projects</a>
+                            <a href="resume.pdf" download class="intro-cta-secondary" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center;">Download Resume</a>
+                        </div>
+                    </div>
+                    <div class="intro-hero-visual">
+                        <div class="intro-floating-card card-1">
+                            <span class="card-icon">⚡</span>
+                            <span class="card-text">Full-Stack Dev</span>
+                        </div>
+                        <div class="intro-floating-card card-2">
+                            <span class="card-icon">📊</span>
+                            <span class="card-text">Data Engineering</span>
+                        </div>
+                        <div class="intro-floating-card card-3">
+                            <span class="card-icon">🔒</span>
+                            <span class="card-text">Cybersecurity</span>
+                        </div>
+                        <div class="intro-orb"></div>
+                    </div>
+                </div>
+
+                <!-- Metrics Strip -->
+                <div class="intro-metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="5">0</span>
+                        <span class="metric-label">Projects Built</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="8">0</span>
+                        <span class="metric-suffix">.4</span>
+                        <span class="metric-label">CGPA</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value" data-target="2">0</span>
+                        <span class="metric-label">Internships</span>
+                    </div>
+                    <div class="metric-divider"></div>
+                    <div class="metric-item">
+                        <span class="metric-value">3</span>
+                        <span class="metric-label">Languages Spoken</span>
+                    </div>
+                </div>
+
+                <!-- Core Values -->
+                <div class="intro-values">
+                    <div class="value-card">
+                        <div class="value-number">01</div>
+                        <h3>Full-Stack Engineering</h3>
+                        <p>I build responsive, component-driven web applications with clean, secure, well-structured code — from frontend UI to backend APIs.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">02</div>
+                        <h3>Data Engineering</h3>
+                        <p>I design and build ETL pipelines, star-schema warehouses, and analytics dashboards using PySpark, SQL, and SparkSQL.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-number">03</div>
+                        <h3>Security-Minded</h3>
+                        <p>I bring a security-first mindset to every build — parameterized queries, vulnerability assessment, and safe system design.</p>
+                    </div>
+                </div>
+
+                <!-- Tech Stack Preview -->
+                <div class="intro-tech">
+                    <p class="tech-label">Technologies I Use</p>
+                    <div class="tech-marquee">
+                        <div class="tech-track">
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">SQL</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">PySpark</span>
+                            <span class="tech-item">FastAPI</span>
+                            <span class="tech-item">Flask</span>
+                            <span class="tech-item">Tkinter</span>
+                            <span class="tech-item">Kali Linux</span>
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">SQL</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">PySpark</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section (was Services) -->
+            <div class="content-section" id="services">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad2)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad2)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">My Skills</h2>
+                    <p class="section-subtitle">Technical expertise across full-stack, data, and security</p>
+                </div>
+
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="switchTab(this, 'development')">Languages & DB</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'design')">Data Engineering</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'consulting')">Frameworks & UI</button>
+                        <button class="tab-btn" onclick="switchTab(this, 'support')">Cybersecurity</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="development">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-code-data.png" alt="Python engineering and automation">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Python</h4>
+                                        <p>Core language for data pipelines, automation, backend logic, and machine learning models like Isolation Forest.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-sql.png" alt="SQL relational database engineering">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>SQL (MySQL / PostgreSQL)</h4>
+                                        <p>Relational database design, normalization, and parameterized queries to prevent injection vulnerabilities.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-fullstack-ai.png" alt="Full-stack JavaScript, HTML, and CSS development">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>JavaScript (ES6+), HTML5, CSS3</h4>
+                                        <p>Building responsive, component-driven frontend interfaces with modern JS and clean semantic markup.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="design">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-data-engineering.png" alt="PySpark and SparkSQL data engineering">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>PySpark & SparkSQL</h4>
+                                        <p>Building end-to-end ETL pipelines with aggregations, joins, and windowing queries at scale.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-warehouse.png" alt="Star-schema data warehousing">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Star Schema Warehousing</h4>
+                                        <p>Designing star-schema data warehouses in SQLite and partitioned Parquet outputs for analytics.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-fastapi-ai.png" alt="FastAPI and AI anomaly detection">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>FastAPI & Anomaly Detection</h4>
+                                        <p>Building service layers with FastAPI and implementing fraud/anomaly detection using Isolation Forest.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="consulting">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-flask-dashboard.png" alt="Flask and Chart.js full-stack dashboards">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Flask & Chart.js</h4>
+                                        <p>Building lightweight backend services and interactive dashboards to visualize pipeline outputs.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-desktop-database.png" alt="Tkinter desktop database applications">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Tkinter Desktop Apps</h4>
+                                        <p>Engineering modular, OOP-based desktop applications with interactive GUIs and relational backends.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-react.png" alt="React and modern frontend development">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Bootstrap / React (Learning)</h4>
+                                        <p>Actively expanding into React and Node.js to build more dynamic, scalable frontend experiences.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="support">
+                            <div class="services-list">
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-cybersecurity.png" alt="Kali Linux and Nmap penetration testing">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Kali Linux & Nmap</h4>
+                                        <p>Running network scans and reconnaissance as part of structured penetration testing methodology.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-wireshark.png" alt="Wireshark and Nessus vulnerability assessment">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Wireshark & Nessus Essentials</h4>
+                                        <p>Packet capture analysis and vulnerability assessment against test environments like Metasploitable2.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                                <div class="service-row">
+                                    <div class="service-row-icon">
+                                        <img src="images/skills-security-reporting.png" alt="Automated cybersecurity reporting">
+                                    </div>
+                                    <div class="service-row-content">
+                                        <h4>Automated Security Reporting</h4>
+                                        <p>Generating structured Word-format assessment reports with real scan data using Node.js.</p>
+                                    </div>
+                                    <div class="service-row-arrow">→</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Section (was Gallery) -->
+            <div class="content-section" id="gallery">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad3)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad3)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">My Projects</h2>
+                    <p class="section-subtitle">Independent engineering work across data, full-stack, and security</p>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterGallery('all', this)">All</button>
+                    <button class="filter-btn" onclick="filterGallery('web', this)">Data & Web</button>
+                    <button class="filter-btn" onclick="filterGallery('mobile', this)">Desktop</button>
+                    <button class="filter-btn" onclick="filterGallery('branding', this)">Security</button>
+                </div>
+
+                <div class="gallery-grid">
+    <a class="gallery-item banking-project-card" data-category="web" href="https://github.com/gopika-13-S/Bank-analytics-ETL" target="_blank" rel="noopener noreferrer" aria-label="Open Banking Analytics ETL project on GitHub">
+        <img src="images/skills-data-engineering.png" alt="Data engineering visualization for Banking Analytics ETL">
+        <div class="gallery-overlay">
+            <h4>Banking Analytics ETL &amp; Dashboard</h4>
+            <p>Python · PySpark · SQLite · Parquet · SparkSQL · FastAPI · Flask · Chart.js</p>
+        </div>
+        <span class="gallery-direct-button" aria-hidden="true">View Project ↗</span>
+    </a>
+    <a class="gallery-item" data-category="branding" href="https://github.com/gopika-13-S/Zero-to-Root" target="_blank" rel="noopener noreferrer">
+        <img src="images/skills-cybersecurity.png" alt="Cybersecurity visualization for penetration testing lab">
+        <div class="gallery-overlay">
+            <h4>Cybersecurity Penetration Testing Lab</h4>
+            <p>Kali Linux · Nmap · Wireshark · Nessus</p>
+            <span class="gallery-code-link">View Code →</span>
+        </div>
+    </a>
+    <a class="gallery-item" data-category="web" href="https://github.com/gopika-13-S/Elysara-website" target="_blank" rel="noopener noreferrer">
+        <img src="images/skills-fullstack-ai.png" alt="Full-stack application visualization for Elysara e-commerce platform">
+        <div class="gallery-overlay">
+            <h4>AI-Augmented E-Commerce Platform</h4>
+            <p>HTML5 · CSS3 · JavaScript · Chatbot Integration</p>
+            <span class="gallery-code-link">View Code →</span>
+        </div>
+    </a>
+    <a class="gallery-item" data-category="mobile" href="https://github.com/gopika-13-S/Student-management-system" target="_blank" rel="noopener noreferrer">
+        <img src="images/skills-desktop-database.png" alt="Desktop database visualization for Student Management System">
+        <div class="gallery-overlay">
+            <h4>Student Database Management System</h4>
+            <p>Python · SQL · Tkinter · OOP</p>
+            <span class="gallery-code-link">View Code →</span>
+        </div>
+    </a>
+</div>
+            </div>
+
+            <!-- Experience Section (was Testimonials) -->
+            <div class="content-section" id="testimonials">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad4)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad4)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Experience & Certifications</h2>
+                    <p class="section-subtitle">Internships, simulations, and professional training</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Collaborated on production-level client interfaces using HTML, CSS, and modern styling utilities to meet high-fidelity design specifications.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h5>Frontend Web Development Internship</h5>
+                                <p>Supreme Technologies</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Completed hands-on simulations focused on code refactoring, enterprise requirements mapping, and agile deployment cycles.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h5>Software Engineering Job Simulation</h5>
+                                <p>Accenture</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Completed comprehensive training covering core cybersecurity fundamentals, threat awareness, and defensive best practices.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h5>Cyber Security for Beginners</h5>
+                                <p>Microsoft</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Trained on ethical hacking tools, methodologies, and the scope of accreditation for security assessment work.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h5>Ethical Hacking Tools & Scope of Accreditation</h5>
+                                <p>Techswot IT Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="content-section" id="about">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad5)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad5)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">My background, education, and what drives me</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-availability">Open to early-career opportunities · Full-time roles · Freelance projects · Internships</p>
+                        <h3>Software Engineer | Full-Stack & Data Engineering</h3>
+                        <p>Computer Science and Engineering student graduating in 2028 with an 8.4 CGPA and hands-on experience building full-stack applications, data pipelines, AI-enabled features, and security-focused systems.</p>
+                        <p>Designed a five-layer Digital Banking platform combining synthetic data generation, PySpark ETL, a SQLite star-schema warehouse, FastAPI services, a Flask/Chart.js dashboard, and fraud detection using rule-based logic and Isolation Forest. Also built partitioned Parquet/SparkSQL analytics pipelines, a responsive e-commerce platform with a customer-service chatbot, and a modular Python/SQL desktop database system.</p>
+                        <p>Strong foundation in Python, SQL, PySpark, SparkSQL, Flask, FastAPI, JavaScript, HTML/CSS, REST API design, database normalization, and cybersecurity tools including Kali Linux, Nmap, Wireshark, and Nessus Essentials. Currently expanding React, Node.js, and GenAI API framework skills.</p>
+                        <p><strong>Career focus:</strong> Software Engineering, Data Engineering, Full-Stack Development, and AI-enabled product teams where I can turn complex requirements into reliable, scalable solutions.</p>
+                        <p><strong>Languages:</strong> English, Tamil, Telugu</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/about-developer.png" alt="Gopika S working on data engineering, AI, and cybersecurity systems">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="content-section" id="contact">
+                <div class="section-header-small">
+                    <div class="small-logo">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="smallLogoGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#00f0ff"/>
+                                    <stop offset="100%" style="stop-color:#ff00d4"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,10 85,32 85,68 50,90 15,68 15,32" fill="none" stroke="url(#smallLogoGrad6)" stroke-width="3"/>
+                            <circle cx="50" cy="50" r="10" fill="url(#smallLogoGrad6)"/>
+                        </svg>
+                    </div>
+                    <div class="small-brand">
+                        <h3>GOPIKA S</h3>
+                        <p>Portfolio</p>
+                    </div>
+                </div>
+                <button class="back-btn" onclick="backToMenu()">← Back to Menu</button>
+
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Let's connect — I'm open to opportunities and collaborations</p>
+                </div>
+
+                <div class="contact-grid">
+                    <form class="contact-form" action="https://formsubmit.co/gopika.pgeps@gmail.com" method="POST" onsubmit="handleContactSubmit(event)">
+                        <input type="hidden" name="_subject" value="New portfolio contact message">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="text" name="_honey" style="display:none">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button class="submit-btn" type="submit">Send Message</button>
+                    </form>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Chennai, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>gopika.pgeps@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+91 8248812866</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💻</div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <p><a href="https://github.com/gopika-13-S" target="_blank" rel="noopener noreferrer" style="color:inherit;">github.com/gopika-13-S</a></p>
+
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🔗</div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/gopika-s-105247305/" target="_blank" rel="noopener noreferrer" aria-label="Open Gopika S LinkedIn profile">linkedin.com/in/gopika-s-105247305 ↗</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer" id="mainFooter">
+            <p>© 2026 Gopika S. Built with HTML, CSS & JavaScript.</p>
+        </footer>
+    </div>
+<script src="templatemo-nexa-scripts.js"></script>
+</body>
+</html>
